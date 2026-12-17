@@ -63,6 +63,12 @@ Projeto acadêmico de e-commerce para supermercados, com levantamento de requisi
 
 **Figma** · **Levantamento de requisitos** · **Fluxos de negócio**
 
+### 💅 Younique — Nail Concept
+
+Projeto em desenvolvimento de uma solução digital voltada ao segmento de nail design, com foco na organização de serviços e agendamentos.
+
+**Desenvolvimento de software** · **Gestão de agendamentos** · **Projeto em andamento** · 🔒 **Repositório privado**
+
 ## 📚 Cursos complementares
 
 | Curso | Instituição |
