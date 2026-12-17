@@ -78,8 +78,8 @@ Projeto acadêmico de e-commerce para supermercados, com levantamento de requisi
 ## 📊 Minha atividade no GitHub
 
 <div align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=AraujoCaua-jpg&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;bg_color=11192B&amp;title_color=79E3D2&amp;text_color=E6E9F0&amp;icon_color=73A8FF&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas do GitHub de Cauã"/>
-  <img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AraujoCaua-jpg&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=11192B&amp;title_color=79E3D2&amp;text_color=E6E9F0&amp;hide_border=true&amp;locale=pt-br" alt="Linguagens mais usadas nos repositórios públicos"/>
+  <img width="59%" src="https://github-readme-stats.vercel.app/api?username=AraujoCaua-jpg&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;bg_color=11192B&amp;title_color=79E3D2&amp;text_color=E6E9F0&amp;icon_color=73A8FF&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas do GitHub de Cauã"/>
+  <img width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AraujoCaua-jpg&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=11192B&amp;title_color=79E3D2&amp;text_color=E6E9F0&amp;hide_border=true&amp;locale=pt-br" alt="Linguagens mais usadas nos repositórios públicos"/>
 </div>
 
 ---
