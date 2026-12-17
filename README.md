@@ -69,6 +69,8 @@ Projeto em desenvolvimento de uma solução digital voltada ao segmento de nail 
 
 **Desenvolvimento de software** · **Gestão de agendamentos** · **Projeto em andamento** · 🔒 **Repositório privado**
 
+🌐 [Acessar o site na Vercel](https://youniquenailconcept-web.vercel.app)
+
 ## 📚 Cursos complementares
 
 | Curso | Instituição |
