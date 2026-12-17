@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
+<title id="title">Cauã Araújo Marques</title>
+<desc id="desc">Estagiário Full Stack e estudante de Engenharia de Software</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11192B"/><stop offset="1" stop-color="#153A48"/></linearGradient>
+<linearGradient id="accent" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#43E6CE"/><stop offset="1" stop-color="#73A8FF"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#92C6D4" stroke-opacity=".12"/></pattern>
+<clipPath id="clip"><rect width="1000" height="286" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="286" rx="22" fill="url(#bg)"/>
+<rect x="0" y="0" width="1000" height="286" fill="url(#grid)" opacity=".38"/>
+<circle cx="879" cy="109" r="202" fill="#45DAC3" opacity=".07"/>
+<circle cx="879" cy="109" r="162" fill="none" stroke="#64D8CD" stroke-opacity=".12"/>
+<path d="M0 280H1000" stroke="url(#accent)" stroke-width="12"/>
+<rect x="40" y="45" width="6" height="155" rx="3" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="65" y="76" fill="#A5E5DF" font-size="22" font-weight="600" letter-spacing="1.2">OLÁ, EU SOU</text>
+<text x="63" y="133" fill="#F3F7FC" font-size="48" font-weight="700">Cauã Araújo Marques</text>
+<text x="65" y="174" fill="#C9D9E9" font-size="23">Estagiário Full Stack | Engenharia de Software</text>
+<rect x="65" y="207" rx="14" width="500" height="36" fill="#122736" stroke="#3C8F8A" stroke-width="1"/>
+<text x="83" y="230" fill="#7CE7D8" font-size="15" font-weight="bold" letter-spacing="1.05">DESENVOLVIMENTO  ·  AUTOMAÇÃO  ·  IA</text>
+</g>
+<g transform="translate(720 52)">
+<rect width="230" height="182" rx="15" fill="#111F32" stroke="#5E9BAF" stroke-opacity=".7"/>
+<path d="M0 30h230" stroke="#426271"/>
+<circle cx="18" cy="15" r="4" fill="#FF8581"/><circle cx="32" cy="15" r="4" fill="#F7CA70"/><circle cx="46" cy="15" r="4" fill="#4ECDB7"/>
+<text x="160" y="19" font-family="monospace" font-size="10" fill="#A0BCC8">DEV</text>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="10">
+<path d="M81 67 48 94l33 27M149 67l33 27-33 27" stroke="#72E4D4"/><path d="M127 57l-24 76" stroke="#7DADFF"/>
+</g>
+<rect x="34" y="153" width="75" height="6" rx="3" fill="#65E2C8"/><rect x="117" y="153" width="75" height="6" rx="3" fill="#557FA0"/>
+</g>
+</g><rect x="1" y="1" width="998" height="284" rx="21" fill="none" stroke="#375265" stroke-width="2"/>
+</svg>
